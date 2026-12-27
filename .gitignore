@@ -19,3 +19,18 @@ frontend/dist/
 
 # Log files
 *.log
+# Generated Python files
+*.pkl
+*.joblib
+
+# Python test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local editor files
+.vscode/

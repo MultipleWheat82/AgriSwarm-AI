@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { checkBackend } from "./services/api";
 import "./App.css";
+import CropRecommendation from "./components/CropRecommendation";
 
 function App() {
     const [status, setStatus] = useState("Connecting...");
@@ -172,7 +173,7 @@ function App() {
                         </article>
 
                     </div>
-
+                    <CropRecommendation />
                     <section className="bottom-panel">
                         <div>
                             <p className="eyebrow">PROJECT DEVELOPMENT</p>
